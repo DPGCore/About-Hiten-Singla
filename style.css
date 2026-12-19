@@ -46,3 +46,7 @@ footer{width:min(1120px,calc(100% - 34px));margin:0 auto;padding:38px 0;display:
 @media(max-width:520px){.hero h1{font-size:48px}.section{padding:78px 0}.section-heading,.work-intro{display:block}.section-heading p,.work-intro p{margin-top:16px}.achievement-wrap{grid-template-columns:1fr}.big-achievement{grid-column:auto}.project h3{font-size:36px}.orbit{width:340px;height:340px}.orbit-two{width:270px;height:270px}.profile-frame{width:78vw}.floating-card{transform:scale(.9) rotate(-5deg)}.card-code{right:-2px}.card-ai{left:-2px}.mini-stats{gap:20px}.social-grid a:nth-child(3){grid-column:auto}footer{align-items:flex-start;flex-wrap:wrap}footer>span{width:100%;margin-left:47px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none}.marquee div{animation:none}.btn,.skill,.project,.work-list a,.social-grid a{transition:none}}
 .achievement-wrap .wide-achievement{grid-column:1/-1;min-height:0}
+/* Copy / save deterrents */
+body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+img{-webkit-user-drag:none;user-drag:none;pointer-events:none}
+@media print{body{display:none!important}}
